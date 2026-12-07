@@ -17,6 +17,8 @@ my $usage = "usage:
 my ($event, @args) = @ARGV;
 die $usage unless $event;
 
+$ENV{PATH} = '/sbin/e-smith:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin';
+
 my $exitcode = event_signal($event, @args);
 
 # reverse exitcode for command-line usage
