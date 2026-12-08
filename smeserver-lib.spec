@@ -12,7 +12,7 @@ Summary: smeserver server and gateway - library module
 %define name smeserver-lib
 Name: %{name}
 %define version 11.0.0
-%define release 28
+%define release 29
 Version: %{version}
 Release: %{release}%{?dist}
 License: Artistic
@@ -42,6 +42,9 @@ AutoReqProv: yes
 smeserver server and gateway software - library module.
 
 %changelog
+* Tue Dec 08 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-29.sme
+- no mailboxRelatedObject for user groups [SME: 13888]
+
 * Mon Dec 07 2026 Brian Read <brianr@koozali.org> 11.0.0-28.sme
 - Add PATH to signal-event [SME: 13872]
 

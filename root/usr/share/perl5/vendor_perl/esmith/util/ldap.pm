@@ -167,7 +167,7 @@ sub ldapaddgroup {
     #$attrs{'mail'} = "$acctName\@$domain";# we might want to set email for ibay there?
     $attrs{'objectClass'} = ['posixGroup'];
   }
-  if ($type eq "machine") {
+  if ($type eq "user" || $type eq "machine") {
     $attrs{'objectClass'} = ['posixGroup'];
   }
   # Create the group in ldap
